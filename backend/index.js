@@ -12,12 +12,7 @@ import fileUpload from 'express-fileupload';
 
 
 app.use(express.json())
-app.use(cors({
-  origin: 'https://pinterest-frontend-5s1swu8fh-mohamed-salehs-projects-e3f5c537.vercel.app', // رابط الفرونت إند الخاص بك
-  credentials: true,
-  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization']
-}));
+app.use(cors({ origin: true, credentials: true }));
 app.use(cookieParser())
 app.use(fileUpload())
 
